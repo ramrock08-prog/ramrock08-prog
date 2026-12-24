@@ -1,7 +1,6 @@
 # Ram Charan
 
-ECE student at NIT Delhi. I build small, working tools for AI systems — the kind
-a team could actually run, not a tutorial copy.
+I build production-grade AI systems teams can actually ship — from zero-dependency LLM observability to verified code repair and real-time opportunity discovery.
 
 ## Featured projects
 
